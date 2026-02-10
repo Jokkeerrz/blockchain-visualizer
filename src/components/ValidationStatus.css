@@ -1,0 +1,88 @@
+.validation-status {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.validation-status.valid {
+  background: linear-gradient(135deg, #1a3a1a 0%, #2d3d2d 100%);
+  border: 2px solid #4caf50;
+}
+
+.validation-status.invalid {
+  background: linear-gradient(135deg, #3a1a1a 0%, #3d2d2d 100%);
+  border: 2px solid #ff6b6b;
+}
+
+.status-icon {
+  font-size: 48px;
+  font-weight: bold;
+  min-width: 60px;
+  text-align: center;
+}
+
+.validation-status.valid .status-icon {
+  color: #4caf50;
+}
+
+.validation-status.invalid .status-icon {
+  color: #ff6b6b;
+}
+
+.status-text h2 {
+  margin: 0 0 5px 0;
+  font-size: 24px;
+}
+
+.status-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.validation-status.valid .status-text h2 {
+  color: #4caf50;
+}
+
+.validation-status.invalid .status-text h2 {
+  color: #ff6b6b;
+}
+
+.status-indicator {
+  margin-left: auto;
+}
+
+.pulse {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.pulse-green {
+  background: #4caf50;
+  box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+}
+
+.pulse-red {
+  background: #ff6b6b;
+  box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7);
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 currentColor;
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+}

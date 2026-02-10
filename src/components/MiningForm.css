@@ -1,0 +1,171 @@
+.mining-form {
+  background: linear-gradient(135deg, #2d2d44 0%, #3d3d54 100%);
+  border: 2px solid #404060;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.controls-section {
+  display: grid;
+  gap: 20px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control-group label {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.difficulty-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+}
+
+.difficulty-btn {
+  padding: 12px;
+  background-color: #404060;
+  color: #e0e0e0;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.difficulty-btn:hover:not(:disabled) {
+  border-color: #4a9eff;
+  background-color: #4a6080;
+}
+
+.difficulty-btn.active {
+  background-color: #4a9eff;
+  color: #ffffff;
+  border-color: #4a9eff;
+}
+
+.difficulty-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.difficulty-info {
+  font-size: 12px;
+  color: #999999;
+  margin: 0;
+  padding: 8px;
+  background-color: #1e1e2e;
+  border-radius: 4px;
+}
+
+#block-data {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .button-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 12px 20px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #4a9eff;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #3a8eff;
+  box-shadow: 0 4px 12px rgba(74, 158, 255, 0.3);
+}
+
+.btn-secondary {
+  background-color: #ff9800;
+  color: white;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #f08700;
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.3);
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mining-result {
+  padding: 15px;
+  background-color: #1e3a2d;
+  border: 2px solid #4caf50;
+  border-radius: 5px;
+  text-align: center;
+  color: #4caf50;
+  font-weight: 600;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mining-spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: #1e1e2e;
+  border-radius: 5px;
+}
+
+.mining-spinner p {
+  color: #b0b0b0;
+  margin: 0;
+}
+
+.spinner {
+  border: 3px solid #404060;
+  border-top: 3px solid #4a9eff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

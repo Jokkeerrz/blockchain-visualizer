@@ -1,0 +1,124 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+}
+
+.app-header {
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+  border-bottom: 2px solid #4a9eff;
+  padding: 40px 0;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.app-header h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+  background: linear-gradient(135deg, #4a9eff, #ff9800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: #b0b0b0;
+  font-size: 16px;
+  margin: 0;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+@media (max-width: 1200px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ledger-section {
+    order: -1;
+  }
+}
+
+.blocks-section h2 {
+  margin-top: 0;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.section-info {
+  color: #b0b0b0;
+  font-size: 14px;
+  margin-bottom: 20px;
+  padding: 12px;
+  background-color: rgba(74, 158, 255, 0.1);
+  border-left: 3px solid #4a9eff;
+  border-radius: 4px;
+}
+
+.blocks-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .blocks-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ledger-section {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.app-footer {
+  background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+  border-top: 2px solid #4a9eff;
+  padding: 30px 20px;
+  text-align: center;
+  color: #b0b0b0;
+  margin-top: 40px;
+}
+
+.app-footer p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Util Classes */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Animation for new blocks */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.block-card {
+  animation: slideUp 0.4s ease;
+}

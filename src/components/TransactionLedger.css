@@ -1,0 +1,93 @@
+.transaction-ledger {
+  background: linear-gradient(135deg, #2d2d44 0%, #3d3d54 100%);
+  border: 2px solid #404060;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.transaction-ledger h3 {
+  margin-top: 0;
+  color: #4a9eff;
+}
+
+.ledger-content {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.empty-message {
+  text-align: center;
+  color: #999999;
+  padding: 40px 20px;
+  font-style: italic;
+}
+
+.transaction-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.transaction-item {
+  display: grid;
+  grid-template-columns: 80px 1fr 140px;
+  gap: 15px;
+  padding: 12px;
+  background-color: #1e1e2e;
+  border-left: 3px solid #4a9eff;
+  border-radius: 5px;
+  font-size: 13px;
+  align-items: center;
+}
+
+.transaction-index {
+  color: #4a9eff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.transaction-data {
+  color: #e0e0e0;
+  word-break: break-word;
+}
+
+.transaction-time {
+  color: #999999;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+/* Custom scrollbar */
+.ledger-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ledger-content::-webkit-scrollbar-track {
+  background: #1e1e2e;
+  border-radius: 3px;
+}
+
+.ledger-content::-webkit-scrollbar-thumb {
+  background: #404060;
+  border-radius: 3px;
+}
+
+.ledger-content::-webkit-scrollbar-thumb:hover {
+  background: #4a9eff;
+}
+
+@media (max-width: 768px) {
+  .transaction-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .transaction-time {
+    text-align: left;
+  }
+}

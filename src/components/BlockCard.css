@@ -1,0 +1,141 @@
+.block-card {
+  background: linear-gradient(135deg, #2d2d44 0%, #3d3d54 100%);
+  border: 2px solid #404060;
+  border-radius: 10px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.block-card:hover {
+  border-color: #4a9eff;
+  box-shadow: 0 6px 12px rgba(74, 158, 255, 0.2);
+}
+
+.block-card.invalid {
+  border-color: #ff4444;
+  background: linear-gradient(135deg, #442d2d 0%, #443d3d 100%);
+}
+
+.block-card.broken-link {
+  border-left: 4px solid #ff6b6b;
+}
+
+.block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #404060;
+}
+
+.block-header h3 {
+  margin: 0;
+  color: #4a9eff;
+}
+
+.timestamp {
+  font-size: 12px;
+  color: #999999;
+}
+
+.block-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.block-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.block-field label {
+  font-size: 12px;
+  color: #b0b0b0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.hash-value,
+.nonce-value {
+  background-color: #1e1e2e;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  word-break: break-all;
+  color: #4a9eff;
+}
+
+.data-display {
+  background-color: #1e1e2e;
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.data-display span {
+  flex: 1;
+  word-break: break-all;
+  color: #e0e0e0;
+}
+
+.edit-form {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-form input {
+  flex: 1;
+}
+
+.btn-edit,
+.btn-save,
+.btn-cancel {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.btn-edit {
+  background-color: #4a9eff;
+  color: white;
+}
+
+.btn-save {
+  background-color: #4caf50;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #f44336;
+  color: white;
+}
+
+.link-indicator {
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.link-indicator.valid {
+  background-color: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+  border: 1px solid #4caf50;
+}
+
+.link-indicator.broken {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #ff6b6b;
+  border: 1px solid #ff6b6b;
+}
